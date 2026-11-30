@@ -4,7 +4,7 @@ id: "070"
 style: photoreal
 media: images            # 이미지 + TTS 만 (컷마다 확대·이동 효과, CLAUDE.md 10-2)
 slug: vancouver-queen
-status: script_ok
+status: done
 working_title: 온 나라의 기대를 짊어진 스무 살, 그날 빙판 위에서 무슨 일이?
 show_title: false        # 049부터 화면 제목 없음 (모바일 세이프 에어리어만 지킴)
 title_lines: ["스무 살 어깨 위", "온 나라의 기대?"]
@@ -95,7 +95,7 @@ scenes:
     beat: solution
     lines:
       - text: "그래서 선수는 아픈 날에도 빙판에 섰습니다. 진통제를 먹고 경기에 나선 적도 있었죠."
-        captions: ["그래서 선수는 아픈 날에도 / 빙판에 섰습니다", "진통제를 먹고 / 경기에 나선 적도 있었죠"]
+        captions: ["그래서 선수는 / 아픈 날에도", "빙판에 섰습니다", "진통제를 먹고 / 경기에 나선 적도 있었죠"]
     visual: 텅 빈 연습 링크에서 땀에 젖은 채 넘어졌다 다시 일어서는 선수 / 작은 알약과 물병
     image_prompt: >-
       An empty practice rink late at night under a few lights, the young skater in a black practice outfit in the middle
@@ -114,7 +114,7 @@ scenes:
     beat: solution
     lines:
       - text: "그리고 운명의 쇼트프로그램, 78.50점으로 1위에 올랐죠."
-        captions: ["그리고 운명의 쇼트프로그램", "78.50점으로 / 1위에 올랐죠"]
+        captions: ["그리고 운명의 / 쇼트프로그램", "78.50점으로 / 1위에 올랐죠"]
     visual: 우아하게 회전하는 선수, 스케이트 날에서 튀는 얼음 가루
     image_prompt: >-
       The young skater in her deep blue dress in the middle of the frame seen from the knees up, gliding in an elegant
@@ -169,14 +169,14 @@ scenes:
     beat: info
     lines:
       - text: "연기를 마친 그녀는, 처음으로 경기 뒤에 눈물을 터뜨렸다고 합니다."
-        captions: ["연기를 마친 그녀는", "처음으로 경기 뒤에 / 눈물을 터뜨렸다고 합니다"]
+        captions: ["연기를 마친 그녀는", "처음으로 경기 뒤에 / 눈물을 터뜨렸다고", "합니다"]
     visual: 빙판 위에서 두 손으로 얼굴을 감싸고 우는 선수
     image_prompt: >-
       Close-up of the young skater in the middle of the frame, standing on the ice after her performance with both hands
       covering her mouth, tears streaming down her face, overwhelmed with emotion, soft arena light. No logos or text.
     characters: [skater]
-    still_motion: push
-    focus: [0.5, 0.42]
+    still_motion: drift
+    focus: [0.5, 0.4]
 
   - id: s09
     beat: info
