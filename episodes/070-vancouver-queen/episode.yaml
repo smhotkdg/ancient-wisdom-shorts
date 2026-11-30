@@ -1,0 +1,236 @@
+# 070 김연아 밴쿠버 — 부상을 달고 온 나라의 기대를 짊어진 스무 살, 여자 최초 150점 (이미지 + 음성만, 실사)
+# 40~60대 공감·국뽕
+id: "070"
+style: photoreal
+media: images            # 이미지 + TTS 만 (컷마다 확대·이동 효과, CLAUDE.md 10-2)
+slug: vancouver-queen
+status: script_ok
+working_title: 온 나라의 기대를 짊어진 스무 살, 그날 빙판 위에서 무슨 일이?
+show_title: false        # 049부터 화면 제목 없음 (모바일 세이프 에어리어만 지킴)
+title_lines: ["스무 살 어깨 위", "온 나라의 기대?"]
+hook: 진땀을 뺐습니다
+caption_keywords: [진땀을 뺐습니다, 금메달, 부상, 진통제, 78.50점, 150.06점, 228.56점, 세계 최고]
+
+story:
+  hero: 선수
+  reveal: [김연아]
+
+characters:
+  - id: skater
+    name: 선수
+    name_en: young Korean woman figure skater of 2010
+    description: >-
+      a slender, graceful Korean woman of about 20 with a calm, focused oval face, bright clear eyes, black hair pulled
+      back into a neat low bun, wearing an elegant deep blue sleeveless figure skating dress with a flowing chiffon
+      skirt and subtle sparkles, white figure skates, no logos or text
+    note: 이야기 주인공. 2010년 밴쿠버 올림픽 여자 피겨 선수 (마지막 대사 전까지 이름을 밝히지 않는다, 실제 인물의 초상이 아닌 창작 인물)
+  - id: fan
+    name: 아버지
+    name_en: Korean father watching TV in 2010
+    description: >-
+      a Korean man in his late 40s with a warm, ordinary face, short black hair with some grey, wearing a grey knitted
+      sweater, 2010 ordinary-family style
+    note: TV로 경기를 지켜본 한국의 가장 (시청자 대신 등장하는 창작 인물)
+
+scenes:
+  - id: s01
+    beat: hook
+    lines:
+      - text: "2010년 2월 밴쿠버, 스무 살 한국 선수는 진땀을 뺐습니다."
+        captions: ["2010년 2월 밴쿠버", "스무 살 한국 선수는 / 진땀을 뺐습니다"]
+      - text: "피겨에서 올림픽 메달을 한 번도 못 딴 나라가, 금메달을 기대하고 있었거든요."
+        captions: ["피겨에서 올림픽 메달을 / 한 번도 못 딴 나라가", "금메달을 기대하고 / 있었거든요"]
+    visual: 경기장 통로 어둠 속에서 눈을 감고 숨을 고르는 선수 / 새벽, 거실 TV 앞에 모여 앉은 아버지
+    image_prompt: >-
+      A dim backstage tunnel of an ice arena in 2010, the young Korean figure skater in the middle of the frame seen
+      from the waist up, standing still with her eyes closed and her hands pressed together, taking a slow deep breath,
+      a bright rink glowing at the end of the tunnel behind her. No logos or text. No other faces in focus.
+    characters: [skater]
+    still_motion: push
+    focus: [0.5, 0.42]
+    extra_clips:
+      - image_prompt: >-
+          A Korean apartment living room in 2010, the father in the middle of the frame seen from the waist up, sitting
+          on the sofa leaning toward a flat-screen TV with his hands clasped tightly in front of his mouth, nervous and
+          hopeful. The TV shows only blurred white light. No other people.
+        characters: [fan]
+        still_motion: zoom_in
+        focus: [0.5, 0.42]
+
+  - id: s02
+    beat: problem
+    lines:
+      - text: "하지만 어릴 때부터 발목, 허리, 고관절까지, 부상을 달고 살았죠."
+        captions: ["하지만 어릴 때부터", "발목, 허리, 고관절까지 / 부상을 달고 살았죠"]
+    visual: 탈의실 벤치에서 테이핑한 발목을 감싸 쥐는 선수 / 스케이트 끈을 꽉 묶는 손
+    image_prompt: >-
+      A quiet locker room, the young skater in a warm-up jacket in the middle of the frame seen from the waist up,
+      sitting on a bench and holding her taped ankle with both hands, wincing slightly, then looking up with resolve.
+      No logos or text. No other people.
+    characters: [skater]
+    still_motion: zoom_in
+    focus: [0.5, 0.45]
+    extra_clips:
+      - image_prompt: >-
+          Close-up of hands pulling the laces of a white figure skate boot tight around a taped ankle, worn blade guards
+          on the bench beside it. Only the hands and skate are visible, no logos.
+        still_motion: drift
+        focus: [0.5, 0.5]
+
+  - id: s03
+    beat: question
+    lines:
+      - text: "온 나라의 기대를 짊어진 스무 살은, 이 무대를 어떻게 버텼을까요?"
+        captions: ["온 나라의 기대를 짊어진 / 스무 살은", "이 무대를 어떻게 / 버텼을까요?"]
+    visual: 텅 빈 빙판 한가운데 홀로 선 선수, 조명이 쏟아진다
+    image_prompt: >-
+      A vast, glittering ice rink under bright arena lights, the young skater in her blue dress standing alone in the
+      center in the middle of the frame seen from the knees up, head slightly bowed, about to begin, the crowd a blur
+      of darkness around the rink. No logos or text.
+    characters: [skater]
+    still_motion: zoom_out
+    focus: [0.5, 0.45]
+
+  - id: s04
+    beat: solution
+    lines:
+      - text: "그래서 선수는 아픈 날에도 빙판에 섰습니다. 진통제를 먹고 경기에 나선 적도 있었죠."
+        captions: ["그래서 선수는 아픈 날에도 / 빙판에 섰습니다", "진통제를 먹고 / 경기에 나선 적도 있었죠"]
+    visual: 텅 빈 연습 링크에서 땀에 젖은 채 넘어졌다 다시 일어서는 선수 / 작은 알약과 물병
+    image_prompt: >-
+      An empty practice rink late at night under a few lights, the young skater in a black practice outfit in the middle
+      of the frame seen from the knees up, getting back up from the ice after a fall, sweat on her brow, jaw set. No
+      logos or text. No other people.
+    characters: [skater]
+    still_motion: pan_up
+    extra_clips:
+      - image_prompt: >-
+          Close-up of a small white pill on an open palm beside a plastic water bottle on a rink-side bench, cold blue
+          rink light. Only the hand is visible, no text or labels.
+        still_motion: zoom_in
+        focus: [0.5, 0.5]
+
+  - id: s05
+    beat: solution
+    lines:
+      - text: "그리고 운명의 쇼트프로그램, 78.50점으로 1위에 올랐죠."
+        captions: ["그리고 운명의 쇼트프로그램", "78.50점으로 / 1위에 올랐죠"]
+    visual: 우아하게 회전하는 선수, 스케이트 날에서 튀는 얼음 가루
+    image_prompt: >-
+      The young skater in her deep blue dress in the middle of the frame seen from the knees up, gliding in an elegant
+      spin on the ice with arms extended, ice spray glittering from her blade under the arena lights, a serene,
+      powerful expression. No logos or text.
+    characters: [skater]
+    still_motion: drift
+    focus: [0.5, 0.42]
+
+  - id: s06
+    beat: twist
+    lines:
+      - text: "그런데 진짜 기적은 이틀 뒤 프리스케이팅이었습니다. 몇 점이 나왔을까요?"
+        captions: ["그런데 진짜 기적은 / 이틀 뒤", "프리스케이팅이었습니다", "몇 점이 나왔을까요?"]
+    visual: 높이 뛰어올라 공중에서 회전하는 선수 / 착지 순간 날카롭게 튀는 얼음
+    image_prompt: >-
+      The young skater in her deep blue dress in the middle of the frame, captured mid-air in a jump spin, arms pulled
+      tight, skirt flaring, the bright arena lights streaking behind her, total focus on her face. No logos or text.
+    characters: [skater]
+    still_motion: push
+    focus: [0.5, 0.42]
+    extra_clips:
+      - image_prompt: >-
+          Close-up of a white figure skate blade landing cleanly on the ice, a sharp crescent of ice spray flying up,
+          dramatic arena light. Only the skate is visible, no logos.
+        still_motion: zoom_in
+        focus: [0.5, 0.55]
+
+  - id: s07
+    beat: resolve
+    lines:
+      - text: "결국 150.06점, 여자 선수 최초의 150점대. 합계 228.56점, 세계 최고 기록이었죠."
+        captions: ["결국 150.06점", "여자 선수 최초의 150점대", "합계 228.56점, / 세계 최고 기록이었죠"]
+    visual: 마지막 포즈로 멈춘 선수와 쏟아지는 박수 / 거실에서 벌떡 일어나 환호하는 아버지
+    image_prompt: >-
+      The young skater in the middle of the frame seen from the waist up, frozen in her final elegant pose in the center
+      of the rink, one arm reaching upward at shoulder height, eyes shining, a storm of light and flowers falling onto
+      the ice around her. No logos or text.
+    characters: [skater]
+    still_motion: zoom_out
+    focus: [0.5, 0.42]
+    extra_clips:
+      - image_prompt: >-
+          The father in the middle of the frame seen from the waist up, jumping up from the sofa in his living room with
+          both fists raised at chest height, shouting with joy and tears in his eyes, TV light on his face. No other
+          people.
+        characters: [fan]
+        still_motion: push
+        focus: [0.5, 0.42]
+
+  - id: s08
+    beat: info
+    lines:
+      - text: "연기를 마친 그녀는, 처음으로 경기 뒤에 눈물을 터뜨렸다고 합니다."
+        captions: ["연기를 마친 그녀는", "처음으로 경기 뒤에 / 눈물을 터뜨렸다고 합니다"]
+    visual: 빙판 위에서 두 손으로 얼굴을 감싸고 우는 선수
+    image_prompt: >-
+      Close-up of the young skater in the middle of the frame, standing on the ice after her performance with both hands
+      covering her mouth, tears streaming down her face, overwhelmed with emotion, soft arena light. No logos or text.
+    characters: [skater]
+    still_motion: push
+    focus: [0.5, 0.42]
+
+  - id: s09
+    beat: info
+    lines:
+      - text: "부상도 부담도 이겨 내고 세계를 울린 이 선수가 바로, 김연아입니다."
+        captions: ["부상도 부담도 이겨 내고 / 세계를 울린 이 선수가", "바로, 김연아입니다"]
+      - text: "여러분이 가장 기억하는 그날의 순간은 무엇인가요? 여러분의 생각이 궁금합니다."
+        captions: ["여러분이 가장 기억하는 / 그날의 순간은", "무엇인가요?", "여러분의 생각이 / 궁금합니다"]
+        cta: true
+    visual: 빙판 위에서 손을 흔들며 환하게 웃는 선수 / 이어서 선수가 시청자를 보며 묻는다
+    image_prompt: >-
+      The young skater seen from the knees up in the middle of the frame, gliding slowly on the ice and waving with a
+      radiant, tearful smile, warm arena light and falling flowers around her. No logos or text. No other people in
+      focus.
+    characters: [skater]
+    still_motion: push
+    focus: [0.5, 0.4]
+    extra_clips:
+      - image_prompt: >-
+          Friendly medium shot of the same young skater from the reference image, wearing a plain white jacket over her
+          dress, seen from the waist up in the middle of the frame, standing rink-side. She smiles warmly toward the
+          viewer and holds one open palm out at chest height in a gentle "what do you think?" gesture. Calm, warm,
+          family-friendly mood. No other people, no logos.
+        characters: [skater]
+        still_motion: zoom_in
+        focus: [0.5, 0.42]
+
+sources:
+  - "서울신문 2010-02-26 '피겨 여자 싱글 금메달 김연아가 걸어온 길은' (1996년 7살에 시작, 주니어 시절 발목 인대 부상·허리 부상·2007~08 시즌부터 고관절 통증, 2006년 그랑프리 파이널은 진통제를 먹고 출전, 밴쿠버 쇼트 78.50·프리 150.06·합계 228.56점 우승, 역대 최고점) — https://m.seoul.co.kr/news/2010/02/26/20100226800030"
+  - "올림픽 공식 사이트 'Yuna Kim and her life-changing Vancouver 2010 gold' (쇼트 78.50, 프리 150.06 — 여자 첫 150점대 세계기록으로 6년 유지, 합계 228.56 — 첫 220점대 세계기록, 한국을 대표해 금메달을 선물해야 한다는 부담, '경기 뒤 눈물을 터뜨린 건 그때가 처음') — https://olympics.com/en/news/yuna-kim-and-her-life-changing-vancouver-2010-gold"
+
+accuracy_notes:
+  - "주인공은 실존 선수 김연아(1990~). 얼굴·의상은 상상으로 그린 창작 인물(실사 화풍이지만 실제 인물의 초상이 아님). 아버지는 TV로 지켜본 국민의 모습을 대신하는 창작 인물. 감정·장면은 설명용 재구성. 마지막 대사 전까지 이름을 밝히지 않는다."
+  - "'진땀을 뺐습니다'는 현대 화자의 연출이며 당시 기록이나 발언이 아니다."
+  - "s01 '스무 살'은 1990년 9월생 기준 2010년 2월 한국 나이(만 19세). '피겨에서 올림픽 메달을 한 번도 못 딴 나라'는 밴쿠버 금메달이 한국 첫 올림픽 피겨 메달이라는 널리 알려진 사실을 쓴 것이며, 이번 출처 두 곳에는 이 표현이 직접 나오지 않는다. 금메달 기대와 부담은 올림픽 공식 사이트 인용 기준."
+  - "s02 발목·허리·고관절 부상은 서울신문 기준."
+  - "s04 진통제를 먹고 출전한 것은 2006년 그랑프리 파이널(서울신문). '아픈 날에도 빙판에 섰다'는 이야기 표현. 화면은 연출."
+  - "s05~s07 쇼트 78.50(1위), 이틀 뒤 프리 150.06, 합계 228.56 — 여자 첫 150점대·첫 220점대 세계기록은 올림픽 공식 사이트·서울신문 기준."
+  - "s08 '경기 뒤 눈물을 터뜨린 건 그때가 처음'은 올림픽 공식 사이트의 인용을 옮긴 것."
+  - "s09 마지막 줄(cta: true)은 시청자에게 건네는 질문이며 이야기 대사가 아니다. s09-2는 그 줄을 위한 컷 (CTA 미디엄 샷 틀)."
+  - "화면에는 오륜·대회·후원사 로고, 국가명 글자, 다른 선수를 넣지 않는다. 음악·의상은 실제 경기와 같지 않게 일반적인 푸른 드레스로 그린다. 화면 인물은 선수 중심, s01-2·s07-2는 아버지. 이미지 + 음성만인 편, 실사, 화면 제목 없음."
+
+youtube:
+  titles:
+    - 온 나라의 기대를 짊어진 스무 살, 그날 빙판 위에서
+    - 피겨 메달 하나 없던 나라에서 나온 세계 최고 점수
+    - 부상과 진통제를 견디고 쓴 228.56점의 기적
+  description: |-
+    ⛸️ 올림픽 피겨에서 메달을 한 번도 못 딴 나라… 그런데 온 국민이 금메달을 기대합니다.
+
+    2010년 2월 밴쿠버, 스무 살 선수는 진땀을 뺐습니다 😥
+    발목, 허리, 고관절까지 부상을 달고 살았고, 진통제를 먹고 경기에 나선 적도 있었죠 💊
+    그리고 운명의 프리스케이팅… 과연 몇 점이 나왔을까요? 😱
+
+    여자 선수 최초의 150점대, 합계 228.56점! 🇰🇷 경기 뒤 처음으로 눈물을 터뜨린 그 선수, 이름은 영상 끝에서!
+  comment_question: 여러분이 가장 기억하는 그날의 순간은 무엇인가요? 여러분의 생각이 궁금합니다.
+  hashtags: [피겨, 밴쿠버, 금메달, 국뽕, 쇼츠]
