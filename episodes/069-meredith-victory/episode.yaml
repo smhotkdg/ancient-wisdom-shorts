@@ -4,7 +4,7 @@ id: "069"
 style: photoreal
 media: images            # 이미지 + TTS 만 (컷마다 확대·이동 효과, CLAUDE.md 10-2)
 slug: meredith-victory
-status: script_ok
+status: done
 working_title: 승객 열두 명짜리 배는 과연 몇 명을 태웠을까?
 show_title: false        # 049부터 화면 제목 없음 (모바일 세이프 에어리어만 지킴)
 title_lines: ["열두 명짜리 배에", "1만 4천 명?"]
@@ -59,7 +59,7 @@ scenes:
     beat: problem
     lines:
       - text: "그때 부두에 닿은 건, 승객 열두 명만 태우게 만든 화물선 한 척."
-        captions: ["그때 부두에 닿은 건", "승객 열두 명만 태우게 만든 / 화물선 한 척"]
+        captions: ["그때 부두에 닿은 건", "승객 열두 명만 / 태우게 만든", "화물선 한 척"]
     visual: 잿빛 바다 위 회색 화물선 한 척이 부두로 다가온다
     image_prompt: >-
       A grey 1950s cargo ship slowly approaching a snowy pier through cold, choppy grey water, cargo cranes on its deck,
@@ -124,15 +124,15 @@ scenes:
     beat: twist
     lines:
       - text: "그런데 크리스마스 무렵, 어머니의 품에서 아기 울음소리가 터졌습니다."
-        captions: ["그런데 크리스마스 무렵", "어머니의 품에서 / 아기 울음소리가 터졌습니다"]
+        captions: ["그런데 크리스마스 무렵", "어머니의 품에서 / 아기 울음소리가", "터졌습니다"]
     visual: 담요에 싸인 갓난아기를 품에 안고 눈물 흘리며 웃는 어머니
     image_prompt: >-
       The young mother in the middle of the frame seen from the waist up, sitting on the cold ship deck wrapped in a
       grey blanket, holding her newborn baby close to her chest, tears of relief and joy on her face, soft dawn light
       breaking through the clouds.
     characters: [mom]
-    still_motion: push
-    focus: [0.5, 0.42]
+    still_motion: zoom_out
+    focus: [0.45, 0.4]
 
   - id: s07
     beat: twist
@@ -170,7 +170,7 @@ scenes:
     beat: info
     lines:
       - text: "지금도 배 한 척으로 가장 많은 생명을 구한 배로, 기네스북에 올라 있죠."
-        captions: ["지금도 배 한 척으로", "가장 많은 생명을 구한 배로", "기네스북에 올라 있죠"]
+        captions: ["지금도 배 한 척으로", "가장 많은 생명을 / 구한 배로", "기네스북에 올라 있죠"]
       - text: "크리스마스의 기적이라 불린 이 배가 바로, 메러디스 빅토리호입니다."
         captions: ["크리스마스의 기적이라 / 불린 이 배가", "바로, 메러디스 / 빅토리호입니다"]
       - text: "여러분 가족에게도 피란길 이야기가 있나요? 여러분의 생각이 궁금합니다."
