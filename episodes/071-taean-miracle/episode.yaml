@@ -1,0 +1,220 @@
+# 071 태안의 기적 — 기름 덮인 바위를 헌 옷과 젓가락으로 닦은 123만 명 (이미지 + 음성만, 실사)
+# 40~60대 공감(직접 다녀온 세대)·감동·국뽕
+id: "071"
+style: photoreal
+media: images            # 이미지 + TTS 만 (컷마다 확대·이동 효과, CLAUDE.md 10-2)
+slug: taean-miracle
+status: script_ok
+working_title: 기계도 못 들어가는 바위 틈의 기름, 무엇으로 닦아 냈을까?
+show_title: false        # 049부터 화면 제목 없음 (모바일 세이프 에어리어만 지킴)
+title_lines: ["헌 옷과 젓가락으로", "바다를 살렸다고?"]
+hook: 기가 막혔습니다
+caption_keywords: [기가 막혔습니다, 까만 기름, 1만 2천, 헌 옷, 젓가락, 숟가락, 123만 명, 유네스코]
+
+story:
+  hero: 주부
+  reveal: [태안의 기적]
+
+characters:
+  - id: mom
+    name: 주부
+    name_en: Korean housewife volunteer of 2007
+    description: >-
+      a Korean woman in her mid-40s with a warm, determined face, cheeks red from the cold wind, short permed black
+      hair under a knitted hat, wearing a white disposable protective suit over a padded winter jacket, a face mask
+      pulled down under her chin, and yellow rubber gloves
+    note: 이야기 주인공. 2007년 겨울 태안으로 달려간 자원봉사자 — 123만 자원봉사자의 모습을 한 사람으로 엮은 창작 인물
+
+scenes:
+  - id: s01
+    beat: hook
+    lines:
+      - text: "2007년 12월 태안, 바닷가에 선 한 주부는 기가 막혔습니다."
+        captions: ["2007년 12월 태안", "바닷가에 선 한 주부는 / 기가 막혔습니다"]
+      - text: "까만 기름이 파도처럼 밀려와, 해변과 바위를 온통 덮었거든요."
+        captions: ["까만 기름이 / 파도처럼 밀려와", "해변과 바위를 / 온통 덮었거든요"]
+    visual: 겨울 바닷가에 선 주부가 할 말을 잃고 입을 가린다 / 검은 기름에 뒤덮인 해변과 바위
+    image_prompt: >-
+      A cold, grey winter beach in December 2007, the Korean housewife volunteer in a white protective suit in the middle
+      of the frame seen from the waist up, standing at the shoreline with one gloved hand over her mouth in shock,
+      staring at the sea, wind blowing. No other faces in focus, no text.
+    characters: [mom]
+    still_motion: push
+    focus: [0.5, 0.42]
+    extra_clips:
+      - image_prompt: >-
+          A wide view of a once-beautiful rocky beach completely coated in thick black crude oil, glossy black waves
+          rolling onto blackened sand and rocks under a heavy grey sky. No people, no text.
+        still_motion: pan_left
+
+  - id: s02
+    beat: problem
+    lines:
+      - text: "바다로 새어 나온 원유만, 무려 1만 2천 킬로리터가 넘었죠."
+        captions: ["바다로 새어 나온 원유만", "무려 1만 2천 킬로리터가 / 넘었죠"]
+    visual: 기름 범벅이 된 바위 틈 클로즈업 / 기름에 젖은 해초와 조개껍데기
+    image_prompt: >-
+      Extreme close-up of jagged coastal rocks and narrow crevices filled with thick, sticky black oil, a few oil-soaked
+      seashells and seaweed stuck in the black sludge, cold grey light. No people.
+    still_motion: zoom_in
+    focus: [0.5, 0.5]
+
+  - id: s03
+    beat: question
+    lines:
+      - text: "기계도 못 들어가는 바위 틈의 기름을, 어떻게 닦아 낼 수 있을까요?"
+        captions: ["기계도 못 들어가는 / 바위 틈의 기름을", "어떻게 닦아 낼 수 / 있을까요?"]
+    visual: 쪼그려 앉아 좁은 바위 틈을 들여다보며 고민하는 주부
+    image_prompt: >-
+      The housewife volunteer in the middle of the frame seen from the waist up, crouching on the blackened rocks and
+      peering into a narrow oil-filled crevice with a frown, thinking hard, cold wind in her hair. No other people in
+      focus.
+    characters: [mom]
+    still_motion: zoom_out
+    focus: [0.5, 0.42]
+
+  - id: s04
+    beat: solution
+    lines:
+      - text: "그래서 주부는 집에서 챙겨 온 헌 옷으로, 바위를 하나하나 닦기 시작했습니다."
+        captions: ["그래서 주부는 / 집에서 챙겨 온 헌 옷으로", "바위를 하나하나 / 닦기 시작했습니다"]
+    visual: 낡은 면 티셔츠로 검은 바위를 박박 문지르는 고무장갑 낀 손 / 금세 새까매지는 헌 옷
+    image_prompt: >-
+      Close-up of yellow rubber-gloved hands scrubbing a black oily rock hard with an old striped cotton T-shirt, the
+      cloth already turning black, the grey stone surface slowly showing through. Only the hands are visible.
+    still_motion: drift
+    focus: [0.5, 0.5]
+    extra_clips:
+      - image_prompt: >-
+          The housewife volunteer in the middle of the frame seen from the waist up, kneeling on the rocks and wiping
+          sweat from her forehead with her wrist, her yellow gloves and white suit smeared black, still smiling with
+          grim determination. No other faces in focus.
+        characters: [mom]
+        still_motion: zoom_in
+        focus: [0.5, 0.42]
+
+  - id: s05
+    beat: solution
+    lines:
+      - text: "그러자 기발한 방법이 나왔죠. 헌 옷을 바위 구멍에 대고, 젓가락으로 쿡쿡!"
+        captions: ["그러자 / 기발한 방법이 나왔죠", "헌 옷을 / 바위 구멍에 대고", "젓가락으로 쿡쿡!"]
+    visual: 바위 구멍에 헌 옷을 대고 나무젓가락으로 쿡쿡 찔러 기름을 빨아들이는 손
+    image_prompt: >-
+      Extreme close-up of rubber-gloved fingers pushing a piece of old cloth into a small oil-filled hole in a rock with a
+      pair of disposable wooden chopsticks, the cloth soaking up the black oil. Only the hands are visible.
+    still_motion: push
+    focus: [0.5, 0.5]
+
+  - id: s06
+    beat: solution
+    lines:
+      - text: "모래 위 기름은 숟가락과 쓰레받기로, 한 겹씩 걷어 냈습니다."
+        captions: ["모래 위 기름은 / 숟가락과 쓰레받기로", "한 겹씩 걷어 냈습니다"]
+    visual: 숟가락으로 검은 모래 표면을 걷어 쓰레받기에 담는 손 / 줄지어 쌓인 기름 자루
+    image_prompt: >-
+      Close-up of a gloved hand skimming a thin layer of black oily sand with a metal spoon into a plastic dustpan on a
+      cold beach, a bucket beside it. Only the hand is visible.
+    still_motion: pan_right
+    extra_clips:
+      - image_prompt: >-
+          A row of filled white sacks and buckets of oily sand lined up neatly along a winter beach, a few cleaned rocks
+          showing grey stone again behind them, soft afternoon light. No people.
+        still_motion: zoom_out
+        focus: [0.5, 0.5]
+
+  - id: s07
+    beat: twist
+    lines:
+      - text: "그런데 이 바닷가에, 전국에서 몇 명이나 달려왔을까요? 무려 123만 명이었습니다."
+        captions: ["그런데 이 바닷가에", "전국에서 몇 명이나 / 달려왔을까요?", "무려 123만 명이었습니다"]
+    visual: 흰 방제복을 입은 수많은 사람들이 해안선을 따라 끝없이 늘어서 바위를 닦는다 / 그 한가운데의 주부
+    image_prompt: >-
+      A breathtaking wide view of a long rocky winter coastline covered with an endless line of thousands of volunteers in
+      white protective suits, all bent over wiping the rocks, stretching to the horizon like a white river. Faces not in
+      focus, no text.
+    still_motion: zoom_out
+    focus: [0.5, 0.5]
+    extra_clips:
+      - image_prompt: >-
+          The housewife volunteer in the middle of the frame seen from the waist up, standing up and looking along the
+          coastline with tears in her eyes and a moved smile, other volunteers in white suits working behind her.
+        characters: [mom]
+        extras: "several volunteers in white protective suits bent over the rocks behind her, small and out of focus"
+        still_motion: push
+        focus: [0.5, 0.42]
+
+  - id: s08
+    beat: resolve
+    lines:
+      - text: "결국 바다는 10년 만에 되살아났고, 그 기록은 유네스코 아시아태평양 기록유산이 됐죠."
+        captions: ["결국 바다는 / 10년 만에 되살아났고", "그 기록은 유네스코 / 아시아태평양", "기록유산이 됐죠"]
+    visual: 맑게 되살아난 푸른 태안 바다와 깨끗한 바위, 갈매기
+    image_prompt: >-
+      A clean, sparkling blue sea on the Taean coast on a bright summer day, clear water washing over clean grey rocks
+      and golden sand, seagulls flying, a peaceful, hopeful scene. No people, no text.
+    still_motion: pan_up
+    extra_clips:
+      - image_prompt: >-
+          A quiet archive table with neatly stacked old photo albums, handwritten volunteer diaries and folded white
+          protective suits, soft window light. All writing blurred and unreadable. No people.
+        still_motion: zoom_in
+        focus: [0.5, 0.5]
+
+  - id: s09
+    beat: info
+    lines:
+      - text: "123만 명이 헌 옷 한 장으로 바다를 살린 이 일이 바로, 태안의 기적입니다."
+        captions: ["123만 명이 / 헌 옷 한 장으로", "바다를 살린 이 일이", "바로, 태안의 기적입니다"]
+      - text: "여러분도 그때 태안에 다녀오셨나요? 여러분의 생각이 궁금합니다."
+        captions: ["여러분도 그때 / 태안에 다녀오셨나요?", "여러분의 생각이 / 궁금합니다"]
+        cta: true
+    visual: 되살아난 바닷가에 선 주부가 바다를 바라보며 웃는다 / 이어서 주부가 시청자를 보며 묻는다
+    image_prompt: >-
+      The same woman, now in a light spring jacket, seen from the knees up in the middle of the frame, standing on the
+      clean sunny beach looking out at the sparkling blue sea with a warm, proud smile, the wind in her hair. No other
+      people.
+    characters: [mom]
+    still_motion: push
+    focus: [0.5, 0.4]
+    extra_clips:
+      - image_prompt: >-
+          Friendly medium shot of the same woman from the reference image, in a light spring jacket, seen from the waist
+          up in the middle of the frame, standing on the sunny beach. She smiles warmly toward the viewer and holds one
+          open palm out at chest height in a gentle "what do you think?" gesture. Calm, warm, family-friendly mood. No
+          other people.
+        characters: [mom]
+        still_motion: zoom_in
+        focus: [0.5, 0.42]
+
+sources:
+  - "한국민족문화대백과사전, 태안기름유출사고 (2007년 12월 7일 태안 인근 해상, 크레인 예인선단과 유조선 허베이스피리트호 충돌, 원유 1만 2547㎘ 유출, 자원봉사자 123만 명, 양동이로 기름을 퍼내고 흡착포·헌 옷으로 바위의 기름을 닦아 냄, 약 10년 만에 오염에서 벗어남) — https://encykorea.aks.ac.kr/Article/E0078980"
+  - "머니투데이 2007-12-29 '나 하나라도 30만 인파…태안의 기적' (만리포, 흡착포나 헌 옷을 바위 구멍에 대고 젓가락으로 쿡쿡 찌르는 방식, 숟가락·쓰레받기·10㎝ 자로 모래 위 기름을 걷어 냄, 사고 20일째 자원봉사자 30만 명) — https://www.mt.co.kr/society/2007/12/29/2007122721494291077"
+  - "더나은미래(조선일보) 2022-12-28 (태안 기름유출 극복 기록물 22만 2129건, 2022년 11월 제9차 MOWCAP 총회에서 유네스코 아시아태평양 기록유산 등재, 자원봉사자 약 123만 명, 하루 최대 약 6만 명) — https://futurechosun.com/archives/71386"
+
+accuracy_notes:
+  - "주부는 123만 자원봉사자의 모습을 한 사람으로 엮은 창작 인물이다. 감정·장면은 몰입을 위한 재구성이며, 얼굴·옷은 상상으로 그린 창작 인물."
+  - "'기가 막혔습니다'는 현대 화자의 연출이며 당시 기록이나 발언이 아니다."
+  - "s02 원유 1만 2547㎘는 백과사전 기준(대본은 '1만 2천 킬로리터가 넘었다')."
+  - "s03 '기계도 못 들어가는 바위 틈'은 사람 손으로 바위를 닦아야 했던 상황을 이야기로 쓴 표현."
+  - "s04 헌 옷·흡착포로 바위를 닦은 것은 백과사전·머니투데이 기준. '집에서 챙겨 온'은 재구성."
+  - "s05~s06 헌 옷을 바위 구멍에 대고 젓가락으로 찌른 방법, 숟가락·쓰레받기로 모래 위 기름을 걷어 낸 것은 머니투데이 기준. '기발한 방법이 나왔다'는 처음엔 문질러 닦다가 이 방법을 찾았다는 기사 서술을 쉽게 쓴 것."
+  - "s07 자원봉사자 123만 명은 백과사전·더나은미래 기준."
+  - "s08 약 10년 만에 오염에서 벗어남(백과사전), 2022년 유네스코 아시아태평양 기록유산 등재(더나은미래). '세계기록유산'이 아니라 '아시아태평양 기록유산'으로 정확히 쓴다."
+  - "s09 마지막 줄(cta: true)은 시청자에게 건네는 질문이며 이야기 대사가 아니다. s09-2는 그 줄을 위한 컷 (CTA 미디엄 샷 틀). 사고 원인 회사 이름은 대본·화면에 넣지 않는다."
+  - "화면에는 기업·단체 로고, 글자를 넣지 않는다. 화면 인물은 주부 중심, s07은 끝없이 늘어선 자원봉사자(얼굴 흐림)와 배경 인물. 이미지 + 음성만인 편, 실사, 화면 제목 없음."
+
+youtube:
+  titles:
+    - 기계도 못 들어가는 바위 틈, 무엇으로 기름을 닦았을까?
+    - 헌 옷과 젓가락으로 바다를 살린 123만 명
+    - 까만 바다가 다시 파래지기까지, 그해 겨울 태안
+  description: |-
+    🌊 까만 기름이 파도처럼 밀려와 해변과 바위를 온통 덮었습니다… 이 바다, 살릴 수 있을까요?
+
+    2007년 12월, 바닷가에 선 한 주부는 기가 막혔습니다 😨
+    기계도 못 들어가는 바위 틈… 그래서 집에서 챙겨 온 헌 옷으로 하나하나 닦기 시작하죠 👕
+    헌 옷을 바위 구멍에 대고 젓가락으로 쿡쿡! 모래 위 기름은 숟가락으로! 🥄
+
+    그런데 이 바닷가에 달려온 사람이 무려 123만 명?! 🇰🇷 그해 겨울의 이야기, 이름은 영상 끝에서!
+  comment_question: 여러분도 그때 태안에 다녀오셨나요? 여러분의 생각이 궁금합니다.
+  hashtags: [자원봉사, 2007년, 감동, 국뽕, 쇼츠]
