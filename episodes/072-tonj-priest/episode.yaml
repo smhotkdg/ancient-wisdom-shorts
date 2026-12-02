@@ -4,7 +4,7 @@ id: "072"
 style: photoreal
 media: images            # 이미지 + TTS 만 (컷마다 확대·이동 효과, CLAUDE.md 10-2)
 slug: tonj-priest
-status: script_ok
+status: done
 working_title: 의사가 단 한 명뿐인 마을, 한국인 신부는 무엇부터 했을까?
 show_title: false        # 049부터 화면 제목 없음 (모바일 세이프 에어리어만 지킴)
 title_lines: ["총 대신 악기를", "쥐여 준 신부?"]
@@ -145,7 +145,7 @@ scenes:
       running down his cheeks, standing beside a simple grave with flowers under a soft grey sky.
     characters: [boy]
     extras: "a few other young band members with brass instruments standing behind him, out of focus"
-    still_motion: zoom_in
+    still_motion: pan_left
     focus: [0.5, 0.42]
 
   - id: s08
@@ -177,7 +177,7 @@ scenes:
       A golden sunset over a dusty village road in South Sudan, the Korean priest seen from the knees up in the middle of
       the frame, walking hand in hand with the smiling boy, a trumpet in the boy's other hand, warm orange sky. No text.
     characters: [priest, boy]
-    still_motion: push
+    still_motion: zoom_out
     focus: [0.5, 0.45]
     extra_clips:
       - image_prompt: >-
