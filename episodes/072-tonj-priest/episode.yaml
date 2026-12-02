@@ -1,0 +1,222 @@
+# 072 이태석 신부 — 내전에 지친 아프리카 마을, 학교를 먼저 짓고 아이들 손에 악기를 쥐여 준 의사 신부 (이미지 + 음성만, 실사)
+# 40~60대 공감('울지 마 톤즈')·감동
+id: "072"
+style: photoreal
+media: images            # 이미지 + TTS 만 (컷마다 확대·이동 효과, CLAUDE.md 10-2)
+slug: tonj-priest
+status: script_ok
+working_title: 의사가 단 한 명뿐인 마을, 한국인 신부는 무엇부터 했을까?
+show_title: false        # 049부터 화면 제목 없음 (모바일 세이프 에어리어만 지킴)
+title_lines: ["총 대신 악기를", "쥐여 준 신부?"]
+hook: 속이 터졌습니다
+caption_keywords: [속이 터졌습니다, 내전, 단 한 사람, 병원, 학교, 트럼펫, 브라스밴드, 의사]
+
+story:
+  hero: 신부
+  reveal: [이태석]
+
+characters:
+  - id: priest
+    name: 신부
+    name_en: Korean Catholic priest and doctor in 2000s Africa
+    description: >-
+      a Korean man in his early 40s with a warm, gentle smiling face, kind crinkled eyes, short black hair, sun-tanned
+      skin, wearing a short-sleeved light blue cotton shirt with a simple wooden cross on a cord, khaki trousers and
+      sandals, a stethoscope around his neck
+    note: 이야기 주인공. 2001년부터 수단 톤즈에서 일한 한국인 의사 신부 (마지막 대사 전까지 이름을 밝히지 않는다, 실제 인물의 초상이 아닌 창작 인물)
+  - id: boy
+    name: 소년
+    name_en: South Sudanese boy of the 2000s
+    description: >-
+      a thin South Sudanese boy about 12 years old with a bright, shy smile, short black hair and big curious eyes,
+      wearing a faded oversized white T-shirt and shorts, barefoot
+    note: 톤즈의 소년 — 뒤에 한국에서 의사가 되는 제자의 모습을 바탕으로 한 창작 인물
+
+scenes:
+  - id: s01
+    beat: hook
+    lines:
+      - text: "2000년대 초 아프리카 수단, 한국에서 온 의사 신부는 속이 터졌습니다."
+        captions: ["2000년대 초 / 아프리카 수단", "한국에서 온 의사 신부는 / 속이 터졌습니다"]
+      - text: "오랜 내전에 지친 마을엔, 병원도 학교도 거의 없었거든요."
+        captions: ["오랜 내전에 지친 마을엔", "병원도 학교도 / 거의 없었거든요"]
+    visual: 붉은 흙길 위 마을 어귀에 선 신부가 낡은 진흙집들을 바라본다 / 텅 빈 들판의 무너진 벽
+    image_prompt: >-
+      A dusty red-earth road at the edge of a poor village of mud huts with thatched roofs in South Sudan in the early
+      2000s, the Korean priest in the middle of the frame seen from the waist up, standing with a medical bag in hand and
+      looking around with a pained, troubled face under the harsh sun. No other faces in focus, no text.
+    characters: [priest]
+    still_motion: push
+    focus: [0.5, 0.42]
+    extra_clips:
+      - image_prompt: >-
+          A crumbling mud-brick wall of an abandoned building on a dry, empty plain under a hazy sky, signs of long war
+          and neglect, a lonely acacia tree in the distance. No people, no text.
+        still_motion: pan_left
+
+  - id: s02
+    beat: problem
+    lines:
+      - text: "이 넓은 땅에서 의술을 아는 사람은, 오직 그 한 사람뿐이었죠."
+        captions: ["이 넓은 땅에서 / 의술을 아는 사람은", "오직 그 한 사람뿐이었죠"]
+    visual: 나무 그늘 아래 노인 환자의 가슴에 청진기를 대는 신부
+    image_prompt: >-
+      Under the shade of a large tree in a dry village, the Korean priest in the middle of the frame seen from the waist
+      up, kneeling to listen to an elderly man's chest with his stethoscope, his face focused and tired, the dry
+      village behind them.
+    characters: [priest]
+    still_motion: zoom_out
+    focus: [0.5, 0.42]
+
+  - id: s03
+    beat: question
+    lines:
+      - text: "의사 한 명이, 이 마을을 어떻게 바꿀 수 있을까요?"
+        captions: ["의사 한 명이", "이 마을을 어떻게 / 바꿀 수 있을까요?"]
+    visual: 밤, 등불 아래 흙집 안에서 신부가 공책을 펴고 깊이 생각한다
+    image_prompt: >-
+      Inside a simple mud-walled room at night lit by a single kerosene lantern, the Korean priest in the middle of the
+      frame seen from the waist up, sitting at a rough wooden table with an open notebook, chin on his hand, deep in
+      thought, then a quiet light of resolve in his eyes. The notebook writing is blurred and unreadable. No other
+      people.
+    characters: [priest]
+    still_motion: zoom_in
+    focus: [0.5, 0.42]
+
+  - id: s04
+    beat: solution
+    lines:
+      - text: "그래서 신부는 직접 벽돌을 날라 병원을 짓고, 학교부터 세웠습니다."
+        captions: ["그래서 신부는 직접 / 벽돌을 날라 병원을 짓고", "학교부터 세웠습니다"]
+    visual: 땀에 젖은 신부가 벽돌을 나르며 웃는다 / 완성된 작은 교실의 학생 뒷모습
+    image_prompt: >-
+      A construction site of a small brick building under the hot sun, the Korean priest in the middle of the frame seen
+      from the waist up, carrying a stack of bricks in both arms, sweat on his face, grinning with energy. No other faces
+      in focus, no text.
+    characters: [priest]
+    still_motion: pan_right
+    extra_clips:
+      - image_prompt: >-
+          A simple new classroom with brick walls and wooden benches, rows of eager South Sudanese children in faded
+          T-shirts seen from behind looking toward a blackboard, warm light through the window. The blackboard writing is
+          blurred and unreadable, faces not in focus.
+        still_motion: zoom_in
+        focus: [0.5, 0.45]
+
+  - id: s05
+    beat: solution
+    lines:
+      - text: "그러자 이번엔 아이들 손에 트럼펫을 쥐여 주었죠. 평화를 노래할 브라스밴드였습니다."
+        captions: ["그러자 이번엔 아이들 손에 / 트럼펫을 쥐여 주었죠", "평화를 노래할 / 브라스밴드였습니다"]
+    visual: 신부가 소년에게 트럼펫 잡는 법을 가르친다 / 반짝이는 금관악기를 든 밴드
+    image_prompt: >-
+      The Korean priest in the middle of the frame seen from the waist up, crouching beside the thin boy and gently
+      showing him how to hold a shiny brass trumpet, both smiling, warm afternoon light in the dusty schoolyard.
+    characters: [priest, boy]
+    still_motion: push
+    focus: [0.5, 0.45]
+    extra_clips:
+      - image_prompt: >-
+          A small brass band of South Sudanese children in matching white shirts standing in a line in a dusty schoolyard,
+          proudly holding gleaming trumpets, tubas and drums, the golden evening sun behind them. Faces softly lit, no text
+          or logos.
+        still_motion: pan_right
+
+  - id: s06
+    beat: twist
+    lines:
+      - text: "그런데 2010년, 신부는 대장암으로 마흔여덟에 세상을 떠났습니다."
+        captions: ["그런데 2010년", "신부는 대장암으로 / 마흔여덟에", "세상을 떠났습니다"]
+    visual: 빈 진료실 의자 위에 놓인 청진기와 나무 십자가
+    image_prompt: >-
+      A quiet, empty clinic room with a simple wooden chair, a stethoscope and a small wooden cross on a cord resting on
+      the seat, soft light through a small window falling across them, a sorrowful, peaceful mood. No people.
+    still_motion: push
+    focus: [0.5, 0.55]
+
+  - id: s07
+    beat: twist
+    lines:
+      - text: "2년 뒤 아이들은 그의 무덤 앞에서, 배운 악기를 불었습니다."
+        captions: ["2년 뒤 아이들은 / 그의 무덤 앞에서", "배운 악기를 불었습니다"]
+    visual: 무덤 앞에서 트럼펫을 불며 눈물 흘리는 소년
+    image_prompt: >-
+      The boy, now a teenager, in the middle of the frame seen from the waist up, playing a brass trumpet with tears
+      running down his cheeks, standing beside a simple grave with flowers under a soft grey sky.
+    characters: [boy]
+    extras: "a few other young band members with brass instruments standing behind him, out of focus"
+    still_motion: zoom_in
+    focus: [0.5, 0.42]
+
+  - id: s08
+    beat: resolve
+    lines:
+      - text: "결국 그 아이들 중 한 명은 어떻게 됐을까요?"
+        captions: ["결국 그 아이들 중 한 명은", "어떻게 됐을까요?"]
+      - text: "한국으로 건너와, 의사가 되었습니다."
+        captions: ["한국으로 건너와 / 의사가 되었습니다"]
+    visual: 한국 병원 복도에서 흰 가운에 청진기를 건 젊은 의사가 된 소년이 웃는다
+    image_prompt: >-
+      A bright, modern Korean hospital corridor, the boy now grown into a young South Sudanese doctor in the middle of the
+      frame seen from the waist up, wearing a white doctor's coat with a stethoscope around his neck, smiling gratefully
+      and proudly. No readable text or logos.
+    characters: [boy]
+    still_motion: push
+    focus: [0.5, 0.4]
+
+  - id: s09
+    beat: info
+    lines:
+      - text: "톤즈 아이들의 아버지가 된 이 신부가 바로, 이태석 신부입니다."
+        captions: ["톤즈 아이들의 아버지가 된 / 이 신부가", "바로, 이태석 신부입니다"]
+      - text: "여러분에게 가장 큰 영향을 준 사람은 누구인가요? 여러분의 생각이 궁금합니다."
+        captions: ["여러분에게 가장 큰 / 영향을 준 사람은", "누구인가요?", "여러분의 생각이 / 궁금합니다"]
+        cta: true
+    visual: 노을 진 흙길에서 소년과 손잡고 걷는 신부 / 이어서 신부가 시청자를 보며 묻는다
+    image_prompt: >-
+      A golden sunset over a dusty village road in South Sudan, the Korean priest seen from the knees up in the middle of
+      the frame, walking hand in hand with the smiling boy, a trumpet in the boy's other hand, warm orange sky. No text.
+    characters: [priest, boy]
+    still_motion: push
+    focus: [0.5, 0.45]
+    extra_clips:
+      - image_prompt: >-
+          Friendly medium shot of the same Korean priest from the reference image, seen from the waist up in the middle
+          of the frame, standing in the sunset village. He smiles warmly toward the viewer and holds one open palm out at
+          chest height in a gentle "what do you think?" gesture. Calm, warm, family-friendly mood. No other people.
+        characters: [priest]
+        still_motion: zoom_in
+        focus: [0.5, 0.42]
+
+sources:
+  - "Korea JoongAng Daily 'South Sudan band finds some closure' (톤즈 지역에서 8년 동안 의료 선교, 오랫동안 그 지역에서 의학 지식을 가진 유일한 사람, 임시 병원 12곳과 학교를 지음, 음악이 아이들의 마음을 북돋운다는 것을 알고 톤즈 브라스밴드 결성, 2012년 단원 29명이 그의 무덤 앞에서 연주, 2010년 48세에 대장암으로 별세, '예수님이라면 학교를 먼저 지었을 것') — https://www.koreajoongangdaily.com/korea/south-sudan-band-finds-some-closure/11068979"
+  - "뉴시스 2019-12-09 (2001년 6월 사제 수품 뒤 수단으로 출국, 2010년 1월 14일 대장암으로 선종, 브라스밴드는 내전 종식을 위한 화해의 뜻으로 만들어짐, 수단어린이장학회 지원 학생 토마스가 의대를 졸업하고 부산 백병원에서 인턴 과정) — https://www.newsis.com/view/NISX20191209_0000854381"
+
+accuracy_notes:
+  - "주인공은 실존 인물 이태석 신부(1962~2010). 얼굴·옷은 상상으로 그린 창작 인물(실사 화풍이지만 실제 인물의 초상이 아님). 소년은 제자 토마스 등 톤즈 아이들의 모습을 바탕으로 한 창작 인물. 감정·장면은 설명용 재구성. 마지막 대사 전까지 이름을 밝히지 않는다."
+  - "'속이 터졌습니다'는 현대 화자의 연출이며 당시 기록이나 발언이 아니다."
+  - "s01 2001년 사제 수품 뒤 수단 출국(뉴시스). '병원도 학교도 거의 없었다'는 내전 지역의 상황을 이야기로 쓴 표현."
+  - "s02 '의학 지식을 가진 유일한 사람'은 JoongAng Daily 기준."
+  - "s04 임시 병원 12곳과 학교를 지음, '학교를 먼저'라는 말은 JoongAng Daily 기준. '직접 벽돌을 날라'는 재구성."
+  - "s05 브라스밴드 결성(JoongAng Daily), 화해·평화의 뜻(뉴시스)을 '평화를 노래할'로 썼다. 트럼펫을 가르친 장면은 JoongAng Daily의 트럼펫 언급을 바탕으로 한 연출."
+  - "s06 2010년 1월 14일 대장암으로 선종(뉴시스), 48세(JoongAng Daily)."
+  - "s07 2012년 단원 29명이 무덤 앞에서 연주(JoongAng Daily). 화면은 연출."
+  - "s08 제자 토마스가 의대를 졸업해 한국 병원에서 인턴 과정(뉴시스) — '한국으로 건너와 의사가 되었다'로 쓴다. 제자 의사 전체 수는 확인하지 않아 쓰지 않는다."
+  - "s09 '톤즈 아이들의 아버지'는 이야기 표현. 마지막 줄(cta: true)은 시청자에게 건네는 질문이며 이야기 대사가 아니다. s09-2는 그 줄을 위한 컷 (CTA 미디엄 샷 틀)."
+  - "화면에는 종교 단체·병원 로고, 글자를 넣지 않는다. 아이들은 존중하는 시선으로 그린다. 화면 인물은 신부 중심, s02·s07에 배경 인물, s04-2·s05-2는 아이들 무리(얼굴 흐림). 이미지 + 음성만인 편, 실사, 화면 제목 없음."
+
+youtube:
+  titles:
+    - 의사가 단 한 명뿐인 마을, 한국인 신부가 제일 먼저 지은 것
+    - 아이들 손에 총 대신 트럼펫을 쥐여 준 사람
+    - 그 마을 소년은 커서 한국에서 의사가 됐다
+  description: |-
+    🎺 오랜 내전에 지친 아프리카 마을… 의술을 아는 사람은 단 한 명뿐이었습니다.
+
+    한국에서 온 의사 신부는 직접 벽돌을 날라 병원을 짓고, 학교부터 세웁니다 🏫
+    그리고 아이들 손에 쥐여 준 건… 반짝이는 트럼펫! 평화를 노래할 브라스밴드였죠 🎶
+    그런데 2010년, 그는 마흔여덟에 세상을 떠납니다 😢
+
+    무덤 앞에서 악기를 불던 아이 중 한 명은, 한국에 와서 의사가 되었습니다 🩺 그 신부의 이름은 영상 끝에서!
+  comment_question: 여러분에게 가장 큰 영향을 준 사람은 누구인가요? 여러분의 생각이 궁금합니다.
+  hashtags: [울지마톤즈, 감동, 의사, 봉사, 쇼츠]
