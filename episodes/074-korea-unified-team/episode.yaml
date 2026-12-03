@@ -4,7 +4,7 @@ id: "074"
 style: photoreal
 media: images            # 이미지 + TTS 만 (컷마다 확대·이동 효과, CLAUDE.md 10-2)
 slug: korea-unified-team
-status: script_ok
+status: done
 working_title: 세계 최강 중국을 넘어야 하는데, 함께 뛸 동료가 북한 선수라면?
 show_title: false        # 049부터 화면 제목 없음 (모바일 세이프 에어리어만 지킴)
 title_lines: ["46일 동안 한 팀", "무슨 일이?"]
@@ -119,7 +119,7 @@ scenes:
       seen from the waist up in a bright competition hall, in matching plain white shirts, gripping each other's hands
       with a determined nod. Only these two women in focus, no logos or text.
     characters: [player, partner]
-    still_motion: push
+    still_motion: zoom_out
     focus: [0.5, 0.42]
     extra_clips:
       - image_prompt: >-
@@ -167,7 +167,7 @@ scenes:
       the frame seen from the waist up, holding both hands for the last time with tearful eyes, wearing plain coats,
       soft grey daylight. Only these two women in focus, no text or signs.
     characters: [player, partner]
-    still_motion: push
+    still_motion: pan_right
     focus: [0.5, 0.42]
     extra_clips:
       - image_prompt: >-
@@ -235,4 +235,4 @@ youtube:
 
     그리고 이어진 눈물의 작별 "잘 가" 😢 그 선수와 팀의 이름은 영상 끝에서!
   comment_question: 여러분에게도 다시 보고 싶은 사람이 있나요? 여러분의 생각이 궁금합니다.
-  hashtags: [탁구, 남북단일팀, "1991", 아리랑, 국뽕, 쇼츠]
+  hashtags: [탁구, 한반도기, "1991", 아리랑, 국뽕, 쇼츠]
