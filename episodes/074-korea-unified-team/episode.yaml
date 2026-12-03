@@ -1,0 +1,238 @@
+# 074 남북 단일팀 '코리아' — 46일 동안 한 팀이 되어 중국의 9연패를 막은 남쪽 탁구 선수 (이미지 + 음성만, 실사)
+# 40~60대 공감·감동·국뽕
+id: "074"
+style: photoreal
+media: images            # 이미지 + TTS 만 (컷마다 확대·이동 효과, CLAUDE.md 10-2)
+slug: korea-unified-team
+status: script_ok
+working_title: 세계 최강 중국을 넘어야 하는데, 함께 뛸 동료가 북한 선수라면?
+show_title: false        # 049부터 화면 제목 없음 (모바일 세이프 에어리어만 지킴)
+title_lines: ["46일 동안 한 팀", "무슨 일이?"]
+hook: 골머리를 앓았습니다
+caption_keywords: [골머리, 중국, 북한 선수, "46일", 아리랑, 잘 가]
+
+story:
+  hero: 그녀
+  reveal: [현정화, 남북 단일팀 코리아]
+
+characters:
+  - id: player
+    name: 남쪽 선수
+    name_en: young South Korean table tennis player of 1991
+    description: >-
+      a bright-eyed Korean woman in her early twenties with a short, permed black bob haircut and a confident but
+      warm face, wearing a plain white short-sleeved sports shirt and navy shorts, a table tennis paddle in hand,
+      no logos or text anywhere
+    note: 이야기 주인공. 1991년 지바 세계탁구선수권 남북 단일팀의 남쪽 선수 (마지막 대사 전까지 이름을 밝히지 않는다, 실제 인물의 초상이 아닌 창작 인물)
+  - id: partner
+    name: 북쪽 선수
+    name_en: young North Korean table tennis player of 1991
+    description: >-
+      a Korean woman in her early twenties with straight black hair tied neatly back, a calm, serious face with gentle
+      eyes, wearing the same plain white short-sleeved sports shirt and navy shorts, no logos or text anywhere
+    note: 복식 짝이 된 북쪽 동료 (리분희를 바탕으로 한 창작 인물, 얼굴은 상상)
+
+scenes:
+  - id: s01
+    beat: hook
+    lines:
+      - text: "1991년 봄, 탁구 간판 선수인 그녀는 골머리를 앓았습니다."
+        captions: ["1991년 봄", "탁구 간판 선수인 그녀는", "골머리를 앓았습니다"]
+      - text: "세계 최강 중국을 넘어야 하는데, 동료가 북한 선수였거든요."
+        captions: ["세계 최강 중국을 / 넘어야 하는데", "동료가 / 북한 선수였거든요"]
+    visual: 훈련장에서 탁구채를 쥔 채 생각에 잠긴 그녀 / 탁구대 위에 놓인 하얀 공과 두 개의 탁구채
+    image_prompt: >-
+      An old 1991 indoor gymnasium with green table tennis tables, the young South Korean player in the middle of the
+      frame seen from the waist up, holding her paddle and staring ahead with a troubled, thoughtful frown, soft window
+      light. No other faces in focus, no logos or text.
+    characters: [player]
+    still_motion: push
+    focus: [0.5, 0.42]
+    extra_clips:
+      - image_prompt: >-
+          Close-up of a green table tennis table with a white ball resting on the net line and two paddles lying on
+          opposite sides of the net, facing each other, soft gym light. No people, no logos or text.
+        still_motion: zoom_in
+        focus: [0.5, 0.5]
+
+  - id: s02
+    beat: problem
+    lines:
+      - text: "말투도 살아온 세상도 달라, 말 한마디 건네기도 어색했죠."
+        captions: ["말투도 / 살아온 세상도 달라", "말 한마디 / 건네기도 어색했죠"]
+      - text: "게다가 상대는 여덟 번 내리 우승한 중국이었죠."
+        captions: ["게다가 상대는", "여덟 번 내리 우승한 / 중국이었죠"]
+    visual: 탁구대 양쪽에 어색하게 마주 선 두 선수 / 체육관 벽에 걸린 빛바랜 우승 트로피 사진들 (글자 없음)
+    image_prompt: >-
+      The young South Korean player and the North Korean player standing on opposite sides of a table tennis table in
+      the gym, seen from the waist up, both holding paddles and glancing at each other awkwardly without smiling, a
+      tense silence, soft light. Only these two women, no logos or text.
+    characters: [player, partner]
+    still_motion: pan_right
+    extra_clips:
+      - image_prompt: >-
+          A row of large shining golden trophy cups on a dark shelf under a spotlight, intimidating and grand, shallow
+          depth of field. No people, no text, no flags.
+        still_motion: drift
+        focus: [0.5, 0.45]
+
+  - id: s03
+    beat: question
+    lines:
+      - text: "적처럼 지내던 남과 북, 어떻게 한 팀이 됐을까요?"
+        captions: ["적처럼 지내던 남과 북", "어떻게 한 팀이 됐을까요?"]
+    visual: 탁구공을 쥔 그녀의 손 클로즈업, 고민하는 눈빛
+    image_prompt: >-
+      Close-up of the young South Korean player's face in the middle of the frame, holding a white table tennis ball
+      near her chin, her eyes thoughtful and determined, warm gym light. No other faces.
+    characters: [player]
+    still_motion: zoom_out
+    focus: [0.5, 0.45]
+
+  - id: s04
+    beat: solution
+    lines:
+      - text: "그래서 그녀는 먼저 다가갔습니다. 46일 동안 함께 먹고, 같은 공을 쳤죠."
+        captions: ["그래서 그녀는 / 먼저 다가갔습니다", "46일 동안 함께 먹고", "같은 공을 쳤죠"]
+    visual: 식당에서 웃으며 반찬을 건네는 그녀 / 땀 흘리며 함께 랠리하는 두 선수
+    image_prompt: >-
+      The young South Korean player in the middle of the frame seen from the waist up at a simple dining table,
+      smiling shyly as she offers a side dish to the North Korean player sitting beside her, who smiles back for the
+      first time, warm evening light. Only these two women, no text.
+    characters: [player, partner]
+    still_motion: zoom_in
+    focus: [0.5, 0.42]
+    extra_clips:
+      - image_prompt: >-
+          Close-up of two hands holding table tennis paddles, a white ball frozen in mid-air between them, sweat
+          drops in the light, dynamic training moment. Only hands and paddles visible, no logos.
+        still_motion: pan_left
+
+  - id: s05
+    beat: solution
+    lines:
+      - text: "국기 대신 한반도기, 국가 대신 아리랑이었습니다."
+        captions: ["국기 대신 한반도기", "국가 대신 / 아리랑이었습니다"]
+    visual: 나란히 서서 손을 맞잡은 두 선수 / 관중석에 펄럭이는 하늘색 한반도기
+    image_prompt: >-
+      The young South Korean player and the North Korean player standing side by side in the middle of the frame,
+      seen from the waist up in a bright competition hall, in matching plain white shirts, gripping each other's hands
+      with a determined nod. Only these two women in focus, no logos or text.
+    characters: [player, partner]
+    still_motion: push
+    focus: [0.5, 0.42]
+    extra_clips:
+      - image_prompt: >-
+          A white flag with a light sky-blue silhouette of the Korean peninsula waving in the air of an arena, warm
+          stadium lights behind it, blurred stands. No text, no other symbols.
+        still_motion: pan_up
+
+  - id: s06
+    beat: twist
+    lines:
+      - text: "그런데 결승에서 중국과 2대 2. 마지막 경기는 북쪽 동료의 몫이었죠. 어떻게 됐을까요?"
+        captions: ["그런데 결승에서 / 중국과 2대 2", "마지막 경기는 / 북쪽 동료의 몫이었죠", "어떻게 됐을까요?"]
+    visual: 벤치에서 두 손을 모으고 경기를 지켜보는 그녀의 얼굴
+    image_prompt: >-
+      The young South Korean player in the middle of the frame seen from the chest up, sitting on the team bench at
+      the edge of a match court, hands clasped tightly in front of her lips, eyes wide and shining with tension,
+      bright arena light. Faces behind her out of focus, no text.
+    characters: [player]
+    still_motion: push
+    focus: [0.5, 0.42]
+
+  - id: s07
+    beat: twist
+    lines:
+      - text: "결국 3대 2, 중국의 아홉 번째 우승을 막았습니다. 남과 북은 부둥켜안고 울었죠."
+        captions: ["결국 3대 2", "중국의 아홉 번째 우승을 / 막았습니다", "남과 북은 / 부둥켜안고 울었죠"]
+    visual: 코트로 뛰어나가 북쪽 동료를 끌어안고 우는 그녀
+    image_prompt: >-
+      The young South Korean player in the middle of the frame seen from the waist up, hugging the North Korean player
+      tightly in the middle of a bright arena court, both crying and laughing at once, tears streaming. Arena stands
+      blurred behind, no logos or text.
+    characters: [player, partner]
+    extras: "two or three teammates in plain white shirts running in from behind, small and out of focus"
+    still_motion: zoom_out
+    focus: [0.5, 0.42]
+
+  - id: s08
+    beat: resolve
+    lines:
+      - text: "하지만 대회가 끝나자 헤어져야 했습니다. 아무것도 약속할 수 없던 그녀는 이 말밖에 못 했죠. 잘 가."
+        captions: ["하지만 대회가 끝나자 / 헤어져야 했습니다", "아무것도 약속할 수 없던 / 그녀는", "이 말밖에 못 했죠", "잘 가"]
+    visual: 공항에서 손을 맞잡고 눈물 흘리는 두 사람 / 손수건으로 눈물을 닦는 그녀
+    image_prompt: >-
+      An airport departure hall in 1991, the young South Korean player and the North Korean player in the middle of
+      the frame seen from the waist up, holding both hands for the last time with tearful eyes, wearing plain coats,
+      soft grey daylight. Only these two women in focus, no text or signs.
+    characters: [player, partner]
+    still_motion: push
+    focus: [0.5, 0.42]
+    extra_clips:
+      - image_prompt: >-
+          Close-up of the young South Korean player in the middle of the frame, pressing a white handkerchief to her
+          wet eyes as she looks back over her shoulder, airport window light. No other faces, no text.
+        characters: [player]
+        still_motion: zoom_in
+        focus: [0.5, 0.42]
+
+  - id: s09
+    beat: info
+    lines:
+      - text: "이 선수가 바로 현정화, 그 팀은 남북 단일팀 코리아입니다."
+        captions: ["이 선수가 바로 현정화", "그 팀은 / 남북 단일팀 코리아입니다"]
+      - text: "여러분에게도 다시 보고 싶은 사람이 있나요? 여러분의 생각이 궁금합니다."
+        captions: ["여러분에게도", "다시 보고 싶은 / 사람이 있나요?", "여러분의 생각이 / 궁금합니다"]
+        cta: true
+    visual: 빈 체육관 탁구대 앞에서 공을 쥐고 미소 짓는 그녀 / 이어서 그녀가 시청자를 보며 묻는다
+    image_prompt: >-
+      The young South Korean player seen from the waist up in the middle of the frame, standing alone beside a table
+      tennis table in a quiet gym at golden hour, holding a white ball in her palm and smiling softly with misty eyes,
+      warm light through tall windows. No other people, no text.
+    characters: [player]
+    still_motion: push
+    focus: [0.5, 0.42]
+    extra_clips:
+      - image_prompt: >-
+          Friendly medium shot of the same young woman from the reference image, wearing a plain light-blue cardigan,
+          seen from the waist up in the middle of the frame, standing in a sunlit park. She smiles warmly toward the
+          viewer and holds one open palm out at chest height in a gentle "what do you think?" gesture. Calm, warm,
+          family-friendly mood. No other people, no logos.
+        characters: [player]
+        still_motion: zoom_in
+        focus: [0.5, 0.42]
+
+sources:
+  - "서울신문 1991-04-30 '“유순복 만세”… 두 단식 따냈다/코리아 여자 우승' (4월 29일 지바 제41회 세계탁구선수권 여자 단체 결승, 코리아가 중국을 3-2로 꺾음, 중국의 9연패 저지, 유순복 두 단식 승리, 2-2에서 유순복이 가오쥔을 꺾고 우승 확정, 73년 사라예보 이후 두 번째) — https://m.seoul.co.kr/news/1991/04/30/19910430015001"
+  - "국가기록원 '기록으로 만나는 대한민국 — 탁구' (1991년 4월 지바 세계선수권 남북 단일팀, 한반도기가 국기를, 아리랑이 국가를 대신, 우승 뒤 남북 선수들이 부둥켜안고 울었다) — https://theme.archives.go.kr/next/koreaOfRecord/tableTennis.do"
+  - "서울신문 2018-02-12 '[그 시절 공직 한 컷] 이 곳서 시작됐다… 현정화ㆍ리분희 남북 단일팀 우승' (1991년 2월 남북체육회담 합의, 국외 전지훈련 포함 46일간 합숙훈련) — https://m.go.seoul.co.kr/news/2018/02/12/20180212035004"
+  - "더팩트 '[김용일의 코리언 레전드] 탁구여왕 현정화' (46일 간의 동반자 리분희, 헤어질 때 편지·전화를 약속할 수 없어 '잘 가'라는 말밖에 못 했다는 현정화의 회고, 손수건을 적신 이별) — https://news.tf.co.kr/read/ogmeta/935867.htm"
+
+accuracy_notes:
+  - "주인공은 실존 선수 현정화(1969~). 북쪽 동료는 리분희를 바탕으로 했지만 얼굴은 상상으로 그린 창작 인물. 감정·장면은 설명용 재구성. 마지막 대사 전까지 현정화와 '코리아'라는 팀 이름을 밝히지 않는다."
+  - "'골머리를 앓았습니다'는 현대 화자의 연출이며 당시 기록이나 발언이 아니다."
+  - "s02 '처음엔 말 한마디 건네기도 어색했죠'는 이야기 재구성(분단 40여 년 만의 첫 합동팀이라는 상황을 쉽게 쓴 표현). '여덟 번 내리 우승'은 서울신문 '중국의 9연패 저지' 기준."
+  - "s04 '먼저 다가갔다'·반찬을 건네는 장면은 이야기 재구성. 46일 합숙훈련은 서울신문 2018 기준."
+  - "s05 현정화·리분희가 복식 짝이었다는 것은 서울신문 1991(결승 복식 현정화·리분희 조)·더팩트 기준. 한반도기·아리랑은 국가기록원 기준."
+  - "s06 결승 2-2에서 마지막 단식을 북측 유순복이 맡아 가오쥔을 이겼다(서울신문 1991). 대본의 '북쪽 동료'는 리분희가 아니라 단일팀 북쪽 선수(유순복)를 가리킨다 — 화면은 북쪽 선수 한 명으로 단순화. 벤치에서 두 손을 모은 모습은 재구성."
+  - "s07 3-2 우승, 중국 9연패 저지는 서울신문 1991, 부둥켜안고 울었다는 국가기록원 기준."
+  - "s08 '잘 가'라는 말밖에 못 했다는 것은 현정화의 회고(더팩트). 공항 장면은 연출(실제 이별 장소는 확인하지 않음)."
+  - "s09 마지막 줄(cta: true)은 시청자에게 건네는 질문이며 이야기 대사가 아니다. s09-2는 그 줄을 위한 컷 (CTA 미디엄 샷 틀)."
+  - "화면에는 태극기·인공기·대회 로고·글자를 넣지 않는다. 하늘색 한반도기만 s05에 나온다. 이미지 + 음성만인 편, 실사, 화면 제목 없음."
+
+youtube:
+  titles:
+    - 세계 최강 중국을 넘어야 하는데, 동료가 북한 선수라면?
+    - 46일 동안 한 팀, 남과 북이 부둥켜안고 운 날
+    - 편지도 전화도 약속할 수 없어서 "잘 가" 한마디
+  description: |-
+    🏓 세계 최강 중국을 이겨야 하는데… 함께 뛸 동료가 북한 선수라면?
+
+    1991년 봄, 한국 탁구 간판 선수는 골머리를 앓았습니다 😵
+    말투도, 살아온 세상도 다른 사람들. 그런데 46일 동안 함께 먹고, 함께 땀 흘리자 놀라운 일이 벌어지는데요 🔥
+    국기 대신 한반도기, 국가 대신 아리랑! 결승 2대 2, 마지막 한 경기의 주인공은…?
+
+    그리고 이어진 눈물의 작별 "잘 가" 😢 그 선수와 팀의 이름은 영상 끝에서!
+  comment_question: 여러분에게도 다시 보고 싶은 사람이 있나요? 여러분의 생각이 궁금합니다.
+  hashtags: [탁구, 남북단일팀, "1991", 아리랑, 국뽕, 쇼츠]
