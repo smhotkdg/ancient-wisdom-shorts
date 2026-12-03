@@ -4,7 +4,7 @@ id: "073"
 style: photoreal
 media: images            # 이미지 + TTS 만 (컷마다 확대·이동 효과, CLAUDE.md 10-2)
 slug: montjuic-hero
-status: script_ok
+status: done
 working_title: 42킬로미터 끝의 가파른 언덕, 스물두 살 청년은 어떻게 했을까?
 show_title: false        # 049부터 화면 제목 없음 (모바일 세이프 에어리어만 지킴)
 title_lines: ["56년 전 같은 날", "무슨 일이?"]
@@ -37,7 +37,7 @@ scenes:
     beat: hook
     lines:
       - text: "1992년 바르셀로나, 스물두 살 한국 마라토너는 두 손 두 발 다 들 뻔했습니다."
-        captions: ["1992년 바르셀로나", "스물두 살 한국 마라토너는", "두 손 두 발 다 들 뻔했습니다"]
+        captions: ["1992년 바르셀로나", "스물두 살 한국 마라토너는", "두 손 두 발 / 다 들 뻔했습니다"]
       - text: "40킬로미터 가까이 달려온 몸 앞에, 가파른 언덕이 버티고 있었거든요."
         captions: ["40킬로미터 가까이 / 달려온 몸 앞에", "가파른 언덕이 / 버티고 있었거든요"]
     visual: 땀범벅이 된 청년이 숨을 몰아쉬며 달린다 / 해 질 녘 하늘로 솟은 가파른 언덕길
@@ -137,7 +137,7 @@ scenes:
       A faded black-and-white 1936-style photograph of a lone young marathon runner crossing a finish line in a large old
       stadium, his head bowed and shoulders heavy, seen from behind and slightly blurred. No flags, symbols or text
       visible.
-    still_motion: zoom_in
+    still_motion: zoom_out
     focus: [0.5, 0.5]
 
   - id: s08
@@ -151,7 +151,7 @@ scenes:
       stadium at sunset with both arms raised wide, face full of joy and tears, a small Korean flag (taegeukgi) pinned on
       his singlet, golden light. Crowd out of focus, no other text or logos.
     characters: [runner]
-    still_motion: zoom_out
+    still_motion: zoom_in
     focus: [0.5, 0.42]
     extra_clips:
       - image_prompt: >-
@@ -175,7 +175,7 @@ scenes:
       sunset with a towel over his shoulders, looking out over the city and the sea with a calm, proud smile. Warm sky.
       No other people.
     characters: [runner]
-    still_motion: push
+    still_motion: pan_left
     focus: [0.5, 0.4]
     extra_clips:
       - image_prompt: >-
